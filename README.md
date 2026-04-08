@@ -1,12 +1,15 @@
 <div align="center">
 
-<!-- Header animado -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=false&width=700&height=100&lines=Hola+%F0%9F%91%8B+Soy+Sebastian+Viollaz;Desarrollador+%7C+Educador+%7C+Entusiasta+de+IA" alt="Typing SVG" />
+<!-- Language selector -->
+🌐 **English** | [**Español**](README_ES.md)
 
-<!-- Badges de contacto -->
+<!-- Animated header -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=false&width=700&height=100&lines=Hey+%F0%9F%91%8B+I'm+Sebastian+Viollaz;Developer+%7C+Educator+%7C+AI+Enthusiast" alt="Typing SVG" />
+
+<!-- Contact badges -->
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sebasviollaz2@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sebastian-viollaz-2269101b9)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white)](#) <!-- Reemplazá # con tu link de portfolio -->
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white)](#) <!-- Replace # with your portfolio link -->
 
 <img src="https://komarev.com/ghpvc/?username=SebastianViollaz&style=flat-square&color=58A6FF" alt="Profile views"/>
 
@@ -14,66 +17,66 @@
 
 ---
 
-## 🧑‍💻 Sobre mí
+## 🧑‍💻 About Me
 
 ```yaml
-nombre: Sebastian Viollaz
-ubicación: Argentina
-rol: Desarrollador de Software & Profesor de Tecnología
-metodología: Vibe Coding
-experiencia_dev: +3 años
-experiencia_docente: +7 años (desde 2019)
-enfoque: Crear soluciones reales y enseñar a otros a hacerlo
+name: Sebastian Viollaz
+location: Argentina
+role: Software Developer & Technology Educator
+methodology: Vibe Coding
+dev_experience: +5 years
+teaching_experience: +7 years (since 2019)
+focus: Building real solutions and teaching others to do the same
 ```
 
 ---
 
-## 🚀 Proyectos destacados
+## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏢 CRM para IITA
-Sistema de gestión de relaciones con clientes desarrollado a medida para un instituto de tecnología.
+### 🏢 CRM for IITA
+Custom-built customer relationship management system for a technology institute.
 
-`Vibe Coding` `CRM` `Gestión de clientes`
+`Vibe Coding` `CRM` `Client Management`
 
 </td>
 <td width="50%" valign="top">
 
-### 🤖 ERP para IITA
-Chatbot con análisis, retroalimentación y automatización de respuestas. Integrado 100% con el CRM para un flujo completamente automatizado de atención al cliente.
+### 🤖 ERP for IITA
+Chatbot with analytics, feedback loops, and automated responses. Fully integrated with the CRM for a completely automated customer service workflow.
 
-`Chatbot` `Automatización` `Atención al cliente`
+`Chatbot` `Automation` `Customer Service`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 💼 CRM Empresarial
-Plataforma CRM tipo SalesForce, adaptada a una consultora particular pero adaptable a múltiples empresas.
+### 💼 Enterprise CRM
+SalesForce-like CRM platform, tailored for a specific consulting firm but adaptable to multiple businesses.
 
-`SaaS` `CRM` `Escalable`
+`SaaS` `CRM` `Scalable`
 
 </td>
 <td width="50%" valign="top">
 
 ### 🔍 Lead Finder
-Aplicación de prospección y búsqueda automatizada de leads para equipos de ventas.
+Automated lead prospecting and discovery application for sales teams.
 
-`Prospección` `Automatización` `Ventas`
+`Prospecting` `Automation` `Sales`
 
 </td>
 </tr>
 <tr>
 <td colspan="2" align="center" valign="top">
 
-### 🛩️ Mantenimiento Preventivo con Drones
-Sistema de reconocimiento de imágenes captadas por drones, integrado con **SAP** para mantenimiento predictivo de activos industriales.
+### 🛩️ Preventive Maintenance with Drones
+Image recognition system using drone-captured footage, integrated with **SAP** for predictive maintenance of industrial assets.
 
-`Computer Vision` `Drones` `SAP` `Mantenimiento Predictivo`
+`Computer Vision` `Drones` `SAP` `Predictive Maintenance`
 
 </td>
 </tr>
@@ -81,7 +84,7 @@ Sistema de reconocimiento de imágenes captadas por drones, integrado con **SAP*
 
 ---
 
-## 🛠️ Stack Tecnológico
+## 🛠️ Tech Stack
 
 <table>
 <tr>
@@ -117,46 +120,16 @@ Sistema de reconocimiento de imágenes captadas por drones, integrado con **SAP*
 
 ---
 
-## 📅 Línea Temporal
+## 🎓 Teaching
 
-```
-2019 ─────────────────────────────────────────────────────── 2026
-  │                                                           │
-  │  📚 2019                                                  │
-  │  Comienzo como Profesor de Tecnología                     │
-  │  Robótica, Python, Videojuegos con Unity                  │
-  │                                                           │
-  │          💻 2023                                           │
-  │          Inicio como Desarrollador de Software             │
-  │          Primeros proyectos con Vibe Coding                │
-  │                                                           │
-  │                  🏢 2023-2024                              │
-  │                  CRM & ERP para IITA                       │
-  │                  Lead Finder                               │
-  │                                                           │
-  │                          🛩️ 2024-2025                      │
-  │                          Drones + SAP                      │
-  │                          CRM Empresarial                   │
-  │                                                           │
-  │                                  🤖 2025-Hoy              │
-  │                                  Clases de IA              │
-  │                                  Más proyectos en camino   │
-  │                                                           │
-  ▼───────────────────────────────────────────────────────────▼
-```
+> _"The best way to learn is to teach."_
 
----
-
-## 🎓 Docencia
-
-> _"La mejor forma de aprender es enseñar."_
-
-| Materia | Descripción |
+| Subject | Description |
 |:--------|:------------|
-| 🤖 **Robótica** | Construcción y programación de robots educativos |
-| 🐍 **Programación con Python** | Fundamentos, lógica y proyectos prácticos |
-| 🎮 **Videojuegos con Unity & C#** | Diseño y desarrollo de juegos desde cero |
-| 🧠 **Inteligencia Artificial** | Fundamentos, herramientas actuales y aplicaciones prácticas |
+| 🤖 **Robotics** | Building and programming educational robots |
+| 🐍 **Python Programming** | Fundamentals, logic, and hands-on projects |
+| 🎮 **Game Dev with Unity & C#** | Game design and development from scratch |
+| 🧠 **Artificial Intelligence** | Fundamentals, current tools, and practical applications |
 
 ---
 
@@ -175,13 +148,13 @@ Sistema de reconocimiento de imágenes captadas por drones, integrado con **SAP*
 
 <div align="center">
 
-### 💡 Metodología: Vibe Coding
+### 💡 Methodology: Vibe Coding
 
-*Acelero el desarrollo de software combinando herramientas de IA con experiencia técnica*
-*para construir soluciones funcionales de forma ágil.*
+*I accelerate software development by combining AI tools with technical expertise*
+*to build functional solutions in an agile way.*
 
 ---
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=2000&color=58A6FF&center=true&vCenter=true&width=435&lines=%22El+c%C3%B3digo+es+poes%C3%ADa+que+resuelve+problemas.%22" alt="Quote" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=2000&color=58A6FF&center=true&vCenter=true&width=435&lines=%22Code+is+poetry+that+solves+problems.%22" alt="Quote" />
 
 </div>

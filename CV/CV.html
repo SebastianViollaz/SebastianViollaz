@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sebastián Viollaz - CV</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 15mm 15mm;
+            background-color: #ffffff;
+        }
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            color: #333333;
+            margin: 0;
+            padding: 0;
+            font-size: 11pt;
+            line-height: 1.4;
+        }
+        * {
+            box-sizing: border-box;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #cccccc;
+            padding-bottom: 10px;
+        }
+        .header h1 {
+            font-size: 24pt;
+            margin: 0 0 5px 0;
+            color: #222222;
+        }
+        .header p {
+            margin: 2px 0;
+            font-size: 10pt;
+            color: #555555;
+        }
+        .header a {
+            color: #0056b3;
+            text-decoration: none;
+        }
+        h2 {
+            font-size: 14pt;
+            color: #2c3e50;
+            text-transform: uppercase;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 3px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+        h3 {
+            font-size: 12pt;
+            margin: 10px 0 2px 0;
+            color: #222222;
+        }
+        .role-date {
+            display: table;
+            width: 100%;
+        }
+        .role {
+            display: table-cell;
+            font-weight: bold;
+            font-size: 11pt;
+            color: #444444;
+        }
+        .date {
+            display: table-cell;
+            text-align: right;
+            font-style: italic;
+            font-size: 10pt;
+            color: #666666;
+        }
+        .company {
+            font-size: 12pt;
+            font-weight: bold;
+            color: #0056b3;
+            margin-top: 15px;
+            margin-bottom: 2px;
+        }
+        ul {
+            margin-top: 5px;
+            margin-bottom: 15px;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 4px;
+            text-align: justify;
+        }
+        .skills-grid {
+            display: table;
+            width: 100%;
+        }
+        .skills-row {
+            display: table-row;
+        }
+        .skills-category {
+            display: table-cell;
+            font-weight: bold;
+            width: 25%;
+            padding: 3px 0;
+            color: #333333;
+        }
+        .skills-list {
+            display: table-cell;
+            width: 75%;
+            padding: 3px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Sebastián Viollaz</h1>
+        <p>Salta, Argentina | Italian National (EU Work Authorization) | Open to Relocation</p>
+        <p>+54 9 387 529-7692 | <a href="mailto:sebasviollaz2@gmail.com">sebasviollaz2@gmail.com</a></p>
+        <p><a href="https://linkedin.com/in/sebastian-viollaz">linkedin.com/in/sebastian-viollaz</a> | <a href="https://github.com/SebastianViollaz">github.com/SebastianViollaz</a></p>
+    </div>
+
+    <h2>Professional Summary</h2>
+    <p style="text-align: justify; margin-top: 5px;">
+        SAP BTP Consultant and AI Engineer with 3+ years of experience in enterprise cloud migration, autonomous agent development, and full-stack application design. Builds end-to-end solutions connecting LLMs to live business infrastructure—from custom RAG pipelines to autonomous support agents across SAP, Jira, and GitHub.
+    </p>
+
+    <h2>Professional Experience</h2>
+
+    <div class="role-date" style="margin-top: 15px;">
+        <div class="role"><span class="company" style="margin-top: 0;">DL Consultores</span></div>
+        <div class="date">Jan 2023 – Jun 2026</div>
+    </div>
+
+    <div class="role-date" style="margin-top: 8px;">
+        <div class="role">SAP BTP Specialist & AI Developer — Assigned to Mercado Libre</div>
+        <div class="date">Jul 2025 – Jun 2026</div>
+    </div>
+    <ul>
+        <li>Maintained CAP/RAP services and Fiori applications on SAP BTP, managing OData services, SAP Workzone configuration, and incident resolution.</li>
+        <li>Built an intelligent chatbot on SAP BTP connecting SAP Inbox to internal microservices, automating workflow queries and incident triage.</li>
+        <li>Deployed an autonomous Python agent integrated with Jira, SAP, and GitHub APIs for end-to-end ticket classification, escalation, and closure without human intervention.</li>
+    </ul>
+
+    <div class="role-date">
+        <div class="role">SAP Mobile (MDK) Engineer</div>
+        <div class="date">Jan 2025 – Jun 2025</div>
+    </div>
+    <ul>
+        <li>Migrated legacy desktop applications to mobile-first environments using SAP MDK, extending BTP capabilities to field operations.</li>
+    </ul>
+
+    <div class="role-date">
+        <div class="role">Full Stack Engineer & AI Developer</div>
+        <div class="date">Jan 2023 – Dec 2024</div>
+    </div>
+    <ul>
+        <li>Built a centralized SAP BTP reporting portal for industrial drone metrics, with an integrated OpenAI-powered chatbot for natural language queries.</li>
+        <li>Deployed YOLO-based computer vision on UAV platforms via Ardupilot for automated industrial defect detection.</li>
+    </ul>
+
+    <div class="role-date" style="margin-top: 15px;">
+        <div class="role"><span class="company" style="margin-top: 0;">Instituto de Innovación y Tecnología Aplicada (IITA)</span></div>
+        <div class="date">2020 – Present</div>
+    </div>
+    <div class="role-date">
+        <div class="role">Technology Director & AI Developer</div>
+        <div class="date"></div>
+    </div>
+    <ul>
+        <li>Built the institution's CRM/ERP from scratch with an integrated conversational AI layer powered by a custom RAG pipeline and LangChain agents with live MCP integration.</li>
+        <li>Set up CI/CD pipelines on GCP (Cloud Build, Cloud Run, Cloud SQL) with Docker, enabling zero-downtime containerized deployments.</li>
+    </ul>
+
+    <h2 style="page-break-before: always;">Technical Skills</h2>
+    <div class="skills-grid">
+        <div class="skills-row">
+            <div class="skills-category">SAP Ecosystem:</div>
+            <div class="skills-list">SAP BTP, SAP BAS, CAP (Cloud Application Programming), RAP (RESTful Application Programming), SAP MDK (Mobile Development Kit), SAP Workzone, Fiori, SAP Joule, SAP Business AI.</div>
+        </div>
+        <div class="skills-row">
+            <div class="skills-category">AI & Orchestration:</div>
+            <div class="skills-list">LangChain, MCP (Model Context Protocol), RAG, OpenAI API, Prompt Engineering, Autonomous Agents, LLM Integration, YOLO.</div>
+        </div>
+        <div class="skills-row">
+            <div class="skills-category">Cloud & DevOps:</div>
+            <div class="skills-list">Google Cloud Platform (Cloud Build, Cloud Run, Cloud SQL, BigQuery, Cloud Pub/Sub, Cloud Tasks, Secret Manager), Docker, CI/CD Pipelines, GitHub Actions.</div>
+        </div>
+        <div class="skills-row">
+            <div class="skills-category">Software & Tools:</div>
+            <div class="skills-list">Python (Advanced), HTML5, JavaScript, Java, C#, Git, Jira, ERP/CRM Development.</div>
+        </div>
+    </div>
+
+    <h2>Languages</h2>
+    <p style="margin-top: 5px; margin-bottom: 15px;">
+        <strong>English:</strong> Advanced (fluent technical and professional proficiency) | <strong>Spanish:</strong> Native | <strong>Italian:</strong> Intermediate | <strong>Portuguese:</strong> Basic
+    </p>
+
+    <h2>Education & Certifications</h2>
+    <ul style="list-style-type: none; padding-left: 0; margin-top: 5px;">
+        <li style="margin-bottom: 5px;"><strong>Computer Engineering</strong> — Universidad Católica de Salta (UCASAL)</li>
+        <li><strong>Continuous Education:</strong> Claude API & Agents (Anthropic) · Artificial Intelligence (Digital House)</li>
+    </ul>
+
+</body>
+</html>
